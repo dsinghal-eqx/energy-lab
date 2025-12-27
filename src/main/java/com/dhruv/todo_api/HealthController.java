@@ -12,3 +12,5 @@ public class HealthController {
         return "OK";
     }
 }
+
+// basic health check endpoint
